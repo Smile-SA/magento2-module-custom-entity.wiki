@@ -1,0 +1,15 @@
+highlight_style: "solarized-dark"
+top_margin_logo_title:  "250px"
+left_margin_logo_title: "400px"
+top_margin_logo_subtitle: "295px"
+left_margin_logo_subtitle: "445px"
+logo_title: "Smile Custom Entity"
+logo_subtitle: "Magento 2 module"
+title: Documentation
+subtitle: Custom Entity
+date: 03/04/2019
+version: '1.0'
+author: Maxime LECLERCQ
+client_logo_path: ~
+
+page_brak: '<div style="page-break-before: always;"></div>'
