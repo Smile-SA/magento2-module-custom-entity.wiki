@@ -2,4 +2,5 @@
 
 !INCLUDE "../GettingStarted.md"
 !INCLUDE "../EntityAttribute.md"
+!INCLUDE "../EntityType.md"
 !INCLUDE "../Entity.md"
