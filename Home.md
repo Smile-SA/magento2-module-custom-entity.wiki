@@ -10,5 +10,5 @@
 ## Developer's Guide
 
 * [Entity](EntityDev)
-    * [Display Entity Set](EntityDev#display-entity-set)
-    * [Display Entity](EntityDev#display-entity)
+    * [How to change Entity Set display?](EntityDev#how-to-change-entity-set-display)
+    * [How to change Entity display?](EntityDev#how-to-change-entity-display)
