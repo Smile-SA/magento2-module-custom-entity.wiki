@@ -34,6 +34,6 @@ Some examples that require a display change:
 
 The same for the entities, the default layout is `smile_custom_entity_entity_view.xml`. If you want change entity view, you can use a `smile_custom_entity_entity_view_type_{entity set name}` layout.
 
-For example: If you have an entity with `Brand` type, you can create a layout `smile_custom_entity_entity_view_brand.xml`.
+For example: If you have an entity with `Brand` type, you can create a layout `smile_custom_entity_entity_view_type_brand.xml`.
 
 An example that require a display change, add a custom attribute in entity page.
