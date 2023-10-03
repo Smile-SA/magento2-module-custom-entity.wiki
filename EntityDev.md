@@ -5,7 +5,7 @@ Entity
 
 The default layout is `smile_custom_entity_set_view`. If you want a custom view for your entity set, you can use a `smile_custom_entity_set_view_{entity set name}` layout for change global entity type display.
 
-For example: If you have a `Brand` entity type, you can create a layout `smile_custom_entity_set_view_brand.xml`.
+For example: If you have a `Brand` entity type, you can create a layout `smile_custom_entity_set_view_type_brand.xml`.
 
 If you want change entity display in entity set, it's possible to use `smile_custom_entity_entity_renderers` layout and append your custom entity renderer. Add a renderer with an alias that is set to the name of the entity type.
 
